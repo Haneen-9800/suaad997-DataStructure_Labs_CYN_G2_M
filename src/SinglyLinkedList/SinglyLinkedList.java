@@ -147,4 +147,4 @@ private Node<E> next;
 
 
 }
-//singly linkedlist update
+//singly linked list update

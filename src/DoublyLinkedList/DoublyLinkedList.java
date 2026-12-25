@@ -114,4 +114,4 @@ private Node<E> next;
 
 
 }
-//doubly linked list update
+//doubly linkedlist update
