@@ -74,5 +74,5 @@ public int binarySearch(int[]a,int svalue,int findex,int lindex) {
     //}
 //}
 
-//Array lecture update
+//Array lecture updatee
 
